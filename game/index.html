@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>ASHENVALE — Survive the Long Night</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #101a12; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: system-ui, -apple-system, sans-serif; overflow: hidden;
+  }
+  #wrap { position: relative; line-height: 0; }
+  canvas {
+    width: min(1280px, 100vw, calc((100vh - 32px) * 16 / 9)); height: auto; aspect-ratio: 16 / 9;
+    background: #233d22; border-radius: 6px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+    image-rendering: auto; cursor: crosshair;
+  }
+  #note {
+    position: absolute; left: 0; right: 0; bottom: -26px;
+    text-align: center; color: #7fae72; font-size: 12px; line-height: 1.4;
+  }
+  @media (max-height: 760px) { #note { display: none; } }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="note">ASHENVALE — an original survival game. WASD move · mouse / Space gather &amp; fight · 1–4 craft · E eat · R drink · C cook</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
